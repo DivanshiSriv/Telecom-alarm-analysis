@@ -1,5 +1,5 @@
 severity,sla_hours
-critical,4
-major,8
-minor,48
-warning,72
+Critical,4
+Major,8
+Minor,48
+Warning,72
